@@ -1,0 +1,49 @@
+.carousel-indicators [data-bs-target] {
+  background-color: #ccc;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.carousel-indicators .active {
+  background-color: #ff5e5e; /* active red dot */
+}
+.hero-title {
+  font-size: 50px;
+}
+
+.btn-service{
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #0dcaf0;
+  color: white;
+   text-decoration: none;
+   border-radius: 20px;
+}
+.btn-service:hover{
+  background-color: #ff5e5e;
+  color: white;
+}
+
+.btn-num{
+  color: #ff5e5e;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.btn-num:hover{
+  color: #ff5e5e;
+}
+
+.fa-solid{
+  height: 44px;
+  width: 44px;
+  background-color: #ff5e5e;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+}

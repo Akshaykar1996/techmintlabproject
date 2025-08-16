@@ -1,0 +1,33 @@
+.collapse {
+  font-weight: 500;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: bold;
+}
+
+.navbar-nav {
+  gap: 2rem;
+}
+
+.btn {
+  box-sizing: border-box;
+  font-size: 30px;
+  background-color: #ff695f;
+  border: none;
+}
+
+.now {
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: none;
+}
+
+.now:hover {
+  background-color: #0dcaf0 !important;
+  color: white !important;
+  border: none;
+}
+
+
+.navbar-nav .nav-item  :hover {
+  color: #ff695f;
+}

@@ -1,0 +1,33 @@
+.hero-section {
+  background: #fff;
+    display: flex;
+    margin-top: 100px;
+}
+
+.pagination-dots .dot {
+  height: 8px;
+  width: 8px;
+  background: #ccc;
+  display: inline-block;
+  border-radius: 50%;
+  margin: 0 4px;
+}
+
+.pagination-dots .dot.active {
+  background: #ff5e5e; 
+}
+
+.text-primary {
+  color: #1da1f2 !important; 
+}
+
+.text-danger {
+  color: #ff5e5e !important; 
+}
+
+.tem-image{
+    display: flex;
+    align-items: end;
+    justify-content: end;
+   background-image: none;
+}
